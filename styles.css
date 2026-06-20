@@ -1,0 +1,75 @@
+* { box-sizing: border-box; }
+input {
+    background-color: black;
+    border-radius: 30px;
+    color: aliceblue;
+
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6;
+}
+
+.center-screen { max-width: 800px; margin: 0 auto; }
+
+.input-section {
+    width: 40%;
+    background: rgb(235, 227, 227);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgb(14, 13, 13);
+}
+
+.preview-section {
+    width: 60%;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+label { font-weight: bold; display: block; margin-top: 15px; margin-bottom: 5px; color: #333; }
+input, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-size: 16px; }
+textarea { resize: vertical; height: 100px; }
+
+.print-btn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: linear-gradient(rgb(255, 238, 0),rgb(252, 180, 48),rgb(255, 94, 0),red );
+    border-color: black;
+    border-radius: 50px;
+    color: white;
+    border-width: 3px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.print-btn:hover { background-color: #2ecc71; }
+
+a { text-decoration: none; color: #3498db; }
+a:hover { text-decoration: underline; }
+
+/* Resume */
+.resume-template { width: 100%; align-self: flex-start; }
+.resume-template h1 { margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+.skill-tag { display: inline-block; background: #e0f2f1; color: #00695c; padding: 5px 10px; margin: 5px 5px 0 0; border-radius: 15px; font-size: 14px; }
+
+/* Certificate */
+.certificate-template { text-align: center; border: 10px double #bdc3c7; padding: 40px; width: 100%; background: #fafafa; }
+.certificate-template h1 { color: #d35400; font-size: 2.5em; text-transform: uppercase; margin-bottom: 10px; }
+
+/* PDF Print Fixes */
+@media print {
+    body { background-color: white; padding: 0; margin: 0; }
+    .input-section, .center-screen, a { display: none !important; }
+    .preview-section { width: 100%; box-shadow: none; border: none; padding: 0; display: block; }
+}

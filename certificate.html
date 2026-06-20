@@ -1,0 +1,20 @@
+<div style="display: flex; gap: 20px;">
+    <div class="input-section">
+        <a href="#!/home" style="display:block; margin-bottom:20px;">⬅ Back</a>
+        <h2>Certificate Details</h2>
+        <label>Name</label><input type="text" ng-model="user.name">
+        <label>Achievement</label><input type="text" ng-model="user.title">
+        <label>Message</label><textarea ng-model="user.bio"></textarea>
+        <button class="print-btn" ng-click="printPDF()">Download PDF</button>
+    </div>
+    <div class="preview-section">
+        <div class="certificate-template">
+            <h1>Certificate</h1>
+            <p>Presented to</p>
+            <h2>{{ user.name || 'Student Name' }}</h2>
+            <p>for</p>
+            <h3>{{ user.title || 'Achievement' }}</h3>
+            <p style="margin-top: 30px; font-style: italic;">{{ user.bio }}</p>
+        </div>
+    </div>
+</div>

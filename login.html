@@ -1,0 +1,12 @@
+<div class="center-screen" style="text-align: center; margin-top: 100px;">
+    <h2>Welcome Back</h2>
+    
+    <p style="color: #e74c3c; font-weight: bold;">{{ errorMessage }}</p>
+    
+    <input type="text" ng-model="userCreds.username" placeholder="Username" style="width: 300px; margin-bottom: 10px;"><br>
+    <input type="password" ng-model="userCreds.password" placeholder="Password" style="width: 300px; margin-bottom: 10px;"><br>
+    
+    <button class="print-btn" style="width: 300px;" ng-click="login()">Login</button>
+    
+    <p style="margin-top: 20px;">Don't have an account? <a href="#!/register">Register here</a></p>
+</div>

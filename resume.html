@@ -1,0 +1,20 @@
+<div style="display: flex; gap: 20px;">
+    <div class="input-section">
+        <a href="#!/home" style="display:block; margin-bottom:20px;">⬅ Back</a>
+        <h2>Resume Details</h2>
+        <label>Name</label><input type="text" ng-model="user.name">
+        <label>Title</label><input type="text" ng-model="user.title">
+        <label>Bio</label><textarea ng-model="user.bio"></textarea>
+        <label>Skills (comma separated)</label><input type="text" ng-model="user.skills">
+        <button class="print-btn" ng-click="printPDF()">Download PDF</button>
+    </div>
+    <div class="preview-section">
+        <div class="resume-template">
+            <h1>{{ user.name || 'Your Name' }}</h1>
+            <h3>{{ user.title || 'Job Title' }}</h3>
+            <p>{{ user.bio || 'Your bio will appear here.' }}</p>
+            <h4 ng-if="user.skills">Skills:</h4>
+            <div><span class="skill-tag" ng-repeat="skill in getSkillsArray(user.skills) track by $index">{{ skill }}</span></div>
+        </div>
+    </div>
+</div>
